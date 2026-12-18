@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-14",
+  "config": {
+    "IND": {
+      "client_url": "https://client.ind.freefiremobile.com/",
+      "server_url": "https://loginbp.ppmainecoonghj.com/",
+      "release_version": "OB55",
+      "client_version": "1.132.21"
+    },
+    "AMERICA": {
+      "client_url": "https://client.us.freefiremobile.com/",
+      "server_url": "https://loginbp.ppmainecoonghj.com/",
+      "release_version": "OB55",
+      "client_version": "1.132.21"
+    },
+    "OTHERS": {
+      "client_url": "https://clientbp.ppmainecoonghj.com/",
+      "server_url": "https://loginbp.ppmainecoonghj.com/",
+      "release_version": "OB55",
+      "client_version": "1.132.21"
+    }
+  }
+}
